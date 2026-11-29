@@ -9,6 +9,9 @@ Sheet layout per character (8 frames, 16x24 each):
   [D0 D1 U0 U1 L0 L1 R0 R1]  -> 128x24 PNG
 Rows: 0-10 head, 11-17 body, 18-23 legs. Sprite feet sit at row 23.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 from PIL import Image, ImageDraw
 import os
 
